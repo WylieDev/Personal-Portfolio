@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio | Wylie</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="logo" href="#">Wylie<ion-icon name="radio-button-off-outline"></ion-icon></a>
+
+      <div class="navbar" id="navbar">
+        <a class="navbar-menu" href="#showcase">Showcase</a>
+        <a class="navbar-menu" href="#about">About</a>
+        <a class="navbar-menu" href="#skills">Skills</a>
+        <a class="navbar-menu" href="#projects">Projects</a>
+        <a class="navbar-menu" href="#contact">Contact</a>
+      </div>
+
+      <!-- burger icon -->
+      <div class="burger" id="burger">
+        <ion-icon name="menu-outline"></ion-icon>
+      </div>
+    </div>
+  </header>
+
+  <div class="hero">
+    <h1>The <span>HTML,CSS Developer</span> For The Web</h1>
+    <p>Creating high-quality web with modern tools and practices for exceptional user experiences.</p>
+    <button class="btn">View Projects</button>
+    <button class="sec-btn">Learn More</button>
+  </div>
+
+  <!-- Showcase -->
+  <section id="showcase">
+    <div class="container">
+      <h1>What's in my Toolkit</h1>
+      <p>Everything needed to build great products on the web</p>
+    </div>
+    <div class="card-container">
+      <div class="card">
+        <ion-icon class="icon" name="pencil-outline"></ion-icon>
+        <h1>Modern UI Design</h1>
+        <p>Creating beautiful, responsive interfaces that look great on any device.</p>
+      </div>
+      <div class="card">
+        <ion-icon class="icon" name="code-outline"></ion-icon>
+        <h1>Clean Code</h1>
+        <p>Writing maintainable, efficient code following modern standards.</p>
+      </div>
+      <div class="card">
+        <ion-icon class="icon" name="flash-outline"></ion-icon>
+        <h1>Responsive Development</h1>
+        <p>Building websites that work flawlessly on all screen sizes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="about">
+      <h1>About Me</h1>
+      <img src="img1.jpg" alt="#">
+      <p>I'm a Frontend Developer focused on crafting clean & user-friendly experiences.</p>
+      <p>I build responsive websites that are fast, easy to use, and follow best coding practices.</p>
+      <button class="btn">Contact Me</button>
+      <button class="sec-btn">Download Resume</button>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="section-title">
+      <h1>Skills</h1>
+      <p>Here are the tools and technologies I use:</p>
+    </div>
+    <div class="skills-container">
+      <div class="skill"><i class="fab fa-html5"></i> HTML5</div>
+      <div class="skill"><i class="fab fa-css3-alt"></i> CSS3</div>
+      <div class="skill"><i class="fab fa-js"></i> JavaScript</div>
+      <div class="skill"><i class="fab fa-figma"></i> Figma</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="section-title">
+      <h1>Projects</h1>
+      <p>Some of my favorite works so far:</p>
+    </div>
+    <div class="projects-container">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>My personal portfolio built with HTML, CSS, and JS.</p>
+      </div>
+      <div class="project-card">
+        <p>A clean and responsive landing page for a product.</p>
+      </div>
+      <div class="project-card">
+
+        <h3>Web UI Design</h3>
+        <p>Creative user interface designed using Figma.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="section-title">
+      <h1>Contact Me</h1>
+      <p>Let’s work together! Send me a message below:</p>
+    </div>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Wylie. All Rights Reserved.</p>
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </footer>
+
+</body>
+</html>
