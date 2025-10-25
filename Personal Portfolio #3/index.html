@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio | Wylie</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <header class="nav-header">
+        <div class="nav">
+            <a class="logo" href="#">Wylie<span>Dev</span></a>
+
+            <!-- Hamburger Icon -->
+            <div class="menu-toggle" id="menu-toggle">
+                <ion-icon name="menu-outline"></ion-icon>
+            </div>
+
+            <div class="nav-links" id="nav-links">
+                <a class="navbar" href="#about">About</a>
+                <a class="navbar" href="#skills">Skills</a>
+                <a class="navbar" href="#projects">Projects</a>
+                <a class="navbar" href="#contact">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="hero">
+        <div>
+            <img src="img1.jpg" alt="Wylie">
+        </div>
+        <div class="hero-text">
+            <h1>Hi! I'm <span>Wylie</span></h1>
+            <h3>Frontend Developer Based in New York, USA</h3>
+            <p>Crafting intuitive and high-performance web interfaces for digital solutions.</p>
+            <button class="btn">Work With Me</button>
+            <button class="btn-sec">See My Portfolio</button>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <div class="skills-title">
+            <h1>Skills</h1>
+            <p>Here are the tools and technologies I use:</p>
+        </div>
+        <div class="skills-container">
+            <div class="skill"><button><ion-icon name="logo-html5"></ion-icon> HTML5</button></div>
+            <div class="skill"><button><ion-icon name="logo-css3"></ion-icon> CSS3</button></div>
+            <div class="skill"><button><ion-icon name="logo-javascript"></ion-icon> JavaScript</button></div>
+            <div class="skill"><button><ion-icon name="logo-figma"></ion-icon> Figma</button></div>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <div class="projects-title">
+            <h1>Projects</h1>
+            <p>Some of my favorite works so far</p>
+        </div>
+        <div class="projects-container">
+            <div class="projects-card">
+                <h3>Portfolio Website</h3>
+                <p>My personal portfolio built with HTML, CSS, and JS.</p>
+                <img src="prj1.png" alt="#">
+            </div>
+            <div class="projects-card">
+                <h3>Landing Page</h3>
+                <p>A clean and responsive landing page for a product.</p>
+                <img src="prj2.png" alt="#">
+            </div>
+            <div class="projects-card">
+                <h3>Web UI Design</h3>
+                <p>Creative user interface designed using Figma.</p>
+                <img src="Promote Your Profitable Website Design.png" alt="#">
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="socials">
+            <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+            <a href="#"><ion-icon name="logo-github"></ion-icon></a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 WylieDev | All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
